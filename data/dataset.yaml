@@ -1,0 +1,19 @@
+# Dataset "warehouse management" (Roboflow, 1014 images, licence à vérifier
+# sur la page du dataset avant republication). Les images ne sont PAS
+# incluses dans ce dépôt — voir le README pour les obtenir.
+#
+# Repris de Drone_Software/data.yaml, chemin absolu Windows remplacé par
+# un chemin relatif.
+
+path: data/converted
+train: train/images
+val: valid/images
+test: test/images
+nc: 6
+names:
+  - box-pallet-wooden
+  - forklift
+  - pallet
+  - pallet_truck
+  - small_load_carrier
+  - stillage

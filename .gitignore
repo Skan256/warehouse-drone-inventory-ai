@@ -1,0 +1,38 @@
+# Modèles entraînés (volumineux) — voir README pour les obtenir/entraîner
+models/
+*.h5
+*.pt
+!weights/.gitkeep
+
+# Datasets et données générées (volumineux)
+data/converted/
+data/synthetic/
+data/raw/
+data/processed/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+
+# Runs d'entraînement YOLO
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+myenv/
+comptage-env/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
